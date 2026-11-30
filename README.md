@@ -56,6 +56,24 @@ This project focuses on developing a 2D city-building game using Unity. Players 
 
 ---
 
+### 4. AI Car Racing Game Development
+
+This project focuses on developing a car racing game using AI-controlled opponents. Players can select different cars and compete against AI racers on a circular race track.
+
+**Features:**
+- Main menu with car selection.
+- Car statistics displaying speed and handling values.
+- Circular race track with checkpoints for AI navigation.
+- AI-controlled opponents that follow the racing route.
+- Race system focused on overtaking opponents.
+- Results screen displaying final race rankings.
+  
+**Preview:**
+
+![CarGame 3D](/CarGame3D/Pictures/race.png)
+
+---
+
 ## Technologies & Tools
 
 - Unity 6.0
