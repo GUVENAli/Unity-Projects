@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 734e4eb232d5f39418897d30da36d37b, type: 3}
+  m_Name: SO_Pawn
+  m_EditorClassIdentifier: 
+  enemyName: Piyon
+  description: "Zaman doldu\u011Funda ortama giren d\xFC\u015Fman"
+  enemyIcon: {fileID: 0}
+  maxHealth: 100
+  moveSpeed: 2.5
+  baseDamage: 10
+  attackRange: 2
+  attackCooldown: 1.5
+  color: {r: 0.7402982, g: 0.83396226, b: 0.21871834, a: 1}
+  armor: 0
+  maxMana: 0
+  viewRadius: 10
+  viewAngle: 90
+  animatorController: {fileID: 9100000, guid: 7430d5ae0e6997e4a97283ae50540154, type: 2}
